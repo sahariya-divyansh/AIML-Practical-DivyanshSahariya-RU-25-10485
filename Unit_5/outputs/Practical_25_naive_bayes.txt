@@ -1,0 +1,16 @@
+Dataset: 14 days, Play = {'No': 5, 'Yes': 9}
+New day: {'Outlook': 'Sunny', 'Temperature': 'Cool', 'Humidity': 'High', 'Wind': 'Strong'}
+
+Without smoothing: P(class) * P(each feature value | class)
+  No : 0.357 * 0.600 * 0.200 * 0.800 * 0.600 = 0.02057
+  Yes: 0.643 * 0.222 * 0.333 * 0.333 * 0.333 = 0.00529
+  P(No) = 0.7954, P(Yes) = 0.2046  ->  Play = No
+
+With Laplace smoothing: P(class) * P(each feature value | class)
+  No : 0.357 * 0.500 * 0.250 * 0.714 * 0.571 = 0.01822
+  Yes: 0.643 * 0.250 * 0.333 * 0.364 * 0.364 = 0.00708
+  P(No) = 0.7201, P(Yes) = 0.2799  ->  Play = No
+
+scikit-learn CategoricalNB: P(No) = 0.7201, P(Yes) = 0.2799
+Same predictions as scikit-learn on all 14 days: True
+Training accuracy: 92.86%

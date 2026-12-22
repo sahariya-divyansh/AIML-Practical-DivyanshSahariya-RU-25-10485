@@ -1,0 +1,16 @@
+Depth  Train error  Test error   Bias  Variance
+    1        0.196       0.228  0.158     0.084
+    2        0.111       0.142  0.067     0.057
+    3        0.108       0.144  0.066     0.060
+    4        0.094       0.156  0.066     0.082
+    5        0.063       0.159  0.034     0.104
+    6        0.045       0.163  0.032     0.111
+    8        0.017       0.170  0.033     0.122
+   10        0.004       0.174  0.030     0.126
+   15        0.000       0.174  0.032     0.127
+
+Error that no classifier can remove (noise) = 0.107
+Lowest test error is at depth 2
+  Depth 1: bias is highest, the model underfits
+  Depth 15: train error is 0.000 but test error is 0.174, the model overfits
+Chart saved as bias_variance_tradeoff.png

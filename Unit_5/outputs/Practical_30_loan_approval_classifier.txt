@@ -1,0 +1,21 @@
+Applications: 80 (56 for training, 24 for testing)
+Positive class: Approved
+
+KNN classifier (k = 5)
+  TP = 10, FN = 2, FP = 3, TN = 9
+  Accuracy  = 0.792
+  Precision = 10/13 = 0.769  (approved loans that were correct)
+  Recall    = 10/12 = 0.833  (good applicants that were approved)
+  F1-score  = 0.800
+
+Rule based classifier
+  TP = 7, FN = 5, FP = 1, TN = 11
+  Accuracy  = 0.750
+  Precision = 7/8 = 0.875  (approved loans that were correct)
+  Recall    = 7/12 = 0.583  (good applicants that were approved)
+  F1-score  = 0.700
+
+New applications (income and loan in thousand rupees):
+  income 80, credit score 760, loan 300 -> KNN: Approved, rules: Approved
+  income 25, credit score 520, loan 600 -> KNN: Rejected, rules: Rejected
+  income 50, credit score 680, loan 450 -> KNN: Approved, rules: Approved

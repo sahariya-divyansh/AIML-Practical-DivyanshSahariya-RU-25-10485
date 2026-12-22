@@ -1,0 +1,15 @@
+Actual   : [1, 0, 1, 1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1]
+Predicted: [1, 0, 1, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 1]
+
+Confusion matrix:
+                  Predicted Spam   Predicted Not Spam
+  Actual Spam     TP = 7             FN = 2
+  Actual Not Spam FP = 2             TN = 9
+
+Accuracy = (7 + 9) / (7 + 9 + 2 + 2) = 16/20 = 80.00%
+Error rate = 20.00%
+Same result as scikit-learn: True
+
+100 mails with only 5 spam, and a filter that always says 'not spam':
+  TP = 0, TN = 95, FP = 0, FN = 5, accuracy = 95.00%
+  Accuracy looks high although no spam was caught, so recall must also be checked.

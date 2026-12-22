@@ -1,0 +1,27 @@
+Students: 60, {'Pass': 36, 'Fail': 24}
+student  attendance  internal result
+    S01          77        23   Pass
+    S02          68        17   Fail
+    S03          73        19   Pass
+    S04          60        14   Fail
+    S05          74        19   Pass
+
+Average values by result:
+        attendance  internal
+result                      
+Fail          62.2      12.6
+Pass          79.8      21.6
+
+Tested on 18 students that were not used in training:
+  Rule based           accuracy = 72.2%
+     actual Pass: 7 predicted Pass, 4 predicted Fail
+     actual Fail: 1 predicted Pass, 6 predicted Fail
+  Logistic regression  accuracy = 77.8%
+     actual Pass: 9 predicted Pass, 2 predicted Fail
+     actual Fail: 2 predicted Pass, 5 predicted Fail
+
+Predictions for new students:
+  attendance 92%, internal 26/30 -> rule: Pass, model: Pass (P(Pass) = 0.99)
+  attendance 78%, internal 14/30 -> rule: Pass, model: Fail (P(Pass) = 0.42)
+  attendance 60%, internal 21/30 -> rule: Fail, model: Pass (P(Pass) = 0.74)
+  attendance 45%, internal 8/30 -> rule: Fail, model: Fail (P(Pass) = 0.02)

@@ -1,0 +1,54 @@
+Original data:
+   Age  Salary  Experience
+0   19   18000           0
+1   22   25000           1
+2   25   32000           2
+3   31   48000           6
+4   38   60000          12
+5   45   75000          20
+6   52   90000          27
+7   60  120000          35
+
+Min-Max scaled:
+     Age  Salary  Experience
+0  0.000   0.000       0.000
+1  0.073   0.069       0.029
+2  0.146   0.137       0.057
+3  0.293   0.294       0.171
+4  0.463   0.412       0.343
+5  0.634   0.559       0.571
+6  0.805   0.706       0.771
+7  1.000   1.000       1.000
+
+Standardized:
+     Age  Salary  Experience
+0 -1.259  -1.234      -1.046
+1 -1.043  -1.020      -0.964
+2 -0.827  -0.807      -0.883
+3 -0.396  -0.320      -0.558
+4  0.108   0.046      -0.071
+5  0.611   0.503       0.579
+6  1.115   0.959       1.147
+7  1.690   1.873       1.797
+
+Summary (min, max, mean, std):
+  Original
+    Age              19.00      60.00      36.50      13.90
+    Salary        18000.00  120000.00   58500.00   32832.91
+    Experience        0.00      35.00      12.88      12.31
+  Min-Max
+    Age               0.00       1.00       0.43       0.34
+    Salary            0.00       1.00       0.40       0.32
+    Experience        0.00       1.00       0.37       0.35
+  Standardized
+    Age              -1.26       1.69       0.00       1.00
+    Salary           -1.23       1.87       0.00       1.00
+    Experience       -1.05       1.80       0.00       1.00
+
+Same result as scikit-learn:
+  MinMaxScaler  : True
+  StandardScaler: True
+
+Effect of an outlier on Min-Max scaling:
+  Salary : [18000, 25000, 32000, 48000, 1000000]
+  Scaled : [0.0, 0.007, 0.014, 0.031, 1.0]
