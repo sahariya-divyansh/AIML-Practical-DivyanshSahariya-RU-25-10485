@@ -1,0 +1,28 @@
+Prior probabilities:
+  P(Rainy) = 6/20 = 0.30
+  P(Cloudy) = 6/20 = 0.30
+  P(Sunny) = 8/20 = 0.40
+
+P(humidity | weather):
+               low  medium    high
+  Rainy       0.11    0.11    0.78
+  Cloudy      0.11    0.67    0.22
+  Sunny       0.73    0.18    0.09
+
+P(temperature | weather):
+              cool    mild     hot
+  Rainy       0.44    0.33    0.22
+  Cloudy      0.44    0.44    0.11
+  Sunny       0.09    0.27    0.64
+
+Predictions:
+  Humidity 87% (high), temperature 21 C (cool)
+    Rainy 0.76, Cloudy 0.22, Sunny 0.02  ->  Rainy
+  Humidity 32% (low), temperature 35 C (hot)
+    Rainy 0.04, Cloudy 0.02, Sunny 0.94  ->  Sunny
+  Humidity 64% (medium), temperature 26 C (mild)
+    Rainy 0.09, Cloudy 0.74, Sunny 0.17  ->  Cloudy
+  Humidity 75% (high), temperature 33 C (hot)
+    Rainy 0.63, Cloudy 0.09, Sunny 0.28  ->  Rainy
+
+Correct on the training data itself: 19/20

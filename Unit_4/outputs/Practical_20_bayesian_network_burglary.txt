@@ -1,0 +1,16 @@
+Joint probability:
+  P(John, Mary, Alarm, no Burglary, no Earthquake)
+  = 0.90 * 0.70 * 0.001 * 0.999 * 0.998
+  = 0.000628
+  Sum of all 32 joint probabilities = 1.0000
+
+Posterior probabilities:
+  P(Alarm)                                         = 0.0025
+  P(Burglary | JohnCalls=True)                     = 0.0163
+  P(Burglary | JohnCalls=True, MaryCalls=True)     = 0.2842
+  P(Earthquake | JohnCalls=True, MaryCalls=True)   = 0.1761
+  P(Burglary | Alarm=True)                         = 0.3736
+  P(Burglary | Alarm=True, Earthquake=True)        = 0.0033
+
+The last two lines show 'explaining away': once an earthquake is known,
+it explains the alarm, so a burglary becomes much less likely.

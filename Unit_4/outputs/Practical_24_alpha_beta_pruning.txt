@@ -1,0 +1,10 @@
+Part 1: game tree [[3, 12, 8], [2, 4, 6], [14, 5, 2]]
+  Min-Max    : value = 3, leaves checked = 9 [3, 12, 8, 2, 4, 6, 14, 5, 2]
+  Alpha-Beta :
+    alpha=3, beta=2: pruned [4, 6]
+               value = 3, leaves checked = 7 [3, 12, 8, 2, 14, 5, 2]
+
+Part 2: complete Tic-Tac-Toe tree from the empty board
+  Min-Max    : value = 0 (draw), nodes = 549946, time = 0.71 s
+  Alpha-Beta : value = 0 (draw), nodes =  18297, time = 0.02 s
+  Same answer with 96.7% fewer nodes

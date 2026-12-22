@@ -1,0 +1,26 @@
+Case 1: stormy evening
+  Evidence: dark clouds (0.9), high humidity (0.7), falling pressure (0.8), strong wind (0.5)
+  R1: IF dark clouds AND high humidity THEN rain: 0.8 * 0.70 = 0.560
+  R2: IF falling pressure OR strong wind THEN rain: 0.6 * 0.80 = 0.480, combined with 0.560 -> 0.771
+  R4: IF rain THEN carry umbrella: 0.9 * 0.77 = 0.694
+  R5: IF rain AND strong wind THEN cancel match: 0.7 * 0.50 = 0.350
+  => rain            CF =  0.771  (probable)
+  => carry umbrella  CF =  0.694  (probable)
+  => cancel match    CF =  0.350  (possible)
+
+Case 2: mixed signs
+  Evidence: dark clouds (0.4), high humidity (0.6), clear sky (0.5)
+  R1: IF dark clouds AND high humidity THEN rain: 0.8 * 0.40 = 0.320
+  R3: IF clear sky THEN rain: -0.7 * 0.50 = -0.350, combined with 0.320 -> -0.044
+  => rain            CF = -0.044  (unknown)
+  => carry umbrella  CF =  0.000  (unknown)
+  => cancel match    CF =  0.000  (unknown)
+
+Case 3: sunny day
+  Evidence: clear sky (1.0), strong wind (0.2)
+  R2: IF falling pressure OR strong wind THEN rain: 0.6 * 0.20 = 0.120
+  R3: IF clear sky THEN rain: -0.7 * 1.00 = -0.700, combined with 0.120 -> -0.659
+  => rain            CF = -0.659  (unlikely)
+  => carry umbrella  CF =  0.000  (unknown)
+  => cancel match    CF =  0.000  (unknown)
+

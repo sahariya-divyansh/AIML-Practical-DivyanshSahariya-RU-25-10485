@@ -1,0 +1,26 @@
+Given:
+  Prior P(D)              = 0.01
+  Sensitivity P(+|D)      = 0.95
+  False positive P(+|~D)  = 0.05
+
+Test is positive:
+  P(+)   = 0.95*0.01 + 0.05*0.99 = 0.0590
+  P(D|+) = 0.95*0.01 / 0.0590 = 0.1610
+
+Test is negative:
+  P(-)   = 0.9410
+  P(D|-) = 0.000531
+
+A second independent test is also positive:
+  P(D|+,+) = 0.7848
+
+Effect of the prior on P(D|+):
+  P(D) = 0.001  ->  P(D|+) = 0.0187
+  P(D) = 0.01   ->  P(D|+) = 0.1610
+  P(D) = 0.1    ->  P(D|+) = 0.6786
+  P(D) = 0.3    ->  P(D|+) = 0.8906
+  P(D) = 0.5    ->  P(D|+) = 0.9500
+
+Check by counting 100000 people:
+  950 true positives and 4950 false positives
+  950 / 5900 = 0.1610

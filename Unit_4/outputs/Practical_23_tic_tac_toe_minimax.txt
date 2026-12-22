@@ -1,0 +1,77 @@
+Choosing a move for X in this position:
+   O | X |  
+  ---+---+---
+     | X |  
+  ---+---+---
+   O |   |  
+Score of each cell: {3: -13, 4: 12, 6: -13, 8: 14, 9: -13}
+Best move: cell 8
+
+AI (X) against a perfect opponent (O):
+
+X plays cell 1
+   X |   |  
+  ---+---+---
+     |   |  
+  ---+---+---
+     |   |  
+
+O plays cell 5
+   X |   |  
+  ---+---+---
+     | O |  
+  ---+---+---
+     |   |  
+
+X plays cell 2
+   X | X |  
+  ---+---+---
+     | O |  
+  ---+---+---
+     |   |  
+
+O plays cell 3
+   X | X | O
+  ---+---+---
+     | O |  
+  ---+---+---
+     |   |  
+
+X plays cell 7
+   X | X | O
+  ---+---+---
+     | O |  
+  ---+---+---
+   X |   |  
+
+O plays cell 4
+   X | X | O
+  ---+---+---
+   O | O |  
+  ---+---+---
+   X |   |  
+
+X plays cell 6
+   X | X | O
+  ---+---+---
+   O | O | X
+  ---+---+---
+   X |   |  
+
+O plays cell 8
+   X | X | O
+  ---+---+---
+   O | O | X
+  ---+---+---
+   X | O |  
+
+X plays cell 9
+   X | X | O
+  ---+---+---
+   O | O | X
+  ---+---+---
+   X | O | X
+Result: Draw
+
+500 games against a random player:
+  AI won 448, drawn 52, AI lost 0
