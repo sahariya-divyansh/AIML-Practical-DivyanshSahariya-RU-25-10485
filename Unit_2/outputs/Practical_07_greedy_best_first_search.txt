@@ -1,0 +1,19 @@
+Greedy Best-First Search from arad to bucharest
+  expand arad (h = 366)
+  expand sibiu (h = 253)
+  expand fagaras (h = 176)
+  Path: arad -> sibiu -> fagaras -> bucharest
+  Cost: 450 km
+
+Greedy Best-First Search from timisoara to bucharest
+  expand timisoara (h = 329)
+  expand lugoj (h = 244)
+  expand mehadia (h = 241)
+  expand drobeta (h = 242)
+  expand craiova (h = 160)
+  expand pitesti (h = 100)
+  Path: timisoara -> lugoj -> mehadia -> drobeta -> craiova -> pitesti -> bucharest
+  Cost: 615 km
+
+Note: the shortest route from arad is 418 km (see Practical 8), so
+greedy search is quick but does not always give the optimal path.

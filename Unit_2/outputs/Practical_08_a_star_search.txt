@@ -1,0 +1,25 @@
+A* Search from arad to bucharest
+  expand arad             g = 0     h = 366   f = 366
+  expand sibiu            g = 140   h = 253   f = 393
+  expand rimnicu_vilcea   g = 220   h = 193   f = 413
+  expand fagaras          g = 239   h = 176   f = 415
+  expand pitesti          g = 317   h = 100   f = 417
+  Path: arad -> sibiu -> rimnicu_vilcea -> pitesti -> bucharest
+  Cost: 418 km
+  Smallest cost found by checking every route: 418 km
+
+A* Search from timisoara to bucharest
+  expand timisoara        g = 0     h = 329   f = 329
+  expand lugoj            g = 111   h = 244   f = 355
+  expand mehadia          g = 181   h = 241   f = 422
+  expand arad             g = 118   h = 366   f = 484
+  expand drobeta          g = 256   h = 242   f = 498
+  expand sibiu            g = 258   h = 253   f = 511
+  expand rimnicu_vilcea   g = 338   h = 193   f = 531
+  expand fagaras          g = 357   h = 176   f = 533
+  expand pitesti          g = 435   h = 100   f = 535
+  expand craiova          g = 376   h = 160   f = 536
+  Path: timisoara -> arad -> sibiu -> rimnicu_vilcea -> pitesti -> bucharest
+  Cost: 536 km
+  Smallest cost found by checking every route: 536 km
+

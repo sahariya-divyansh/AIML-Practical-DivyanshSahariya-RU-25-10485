@@ -1,0 +1,33 @@
+3-Queens:
+  No solution exists
+
+4-Queens:
+  First solution: [3,1,4,2]
+  . Q . . 
+  . . . Q 
+  Q . . . 
+  . . Q . 
+  Total solutions: 2
+
+6-Queens:
+  First solution: [5,3,1,6,4,2]
+  . . Q . . . 
+  . . . . . Q 
+  . Q . . . . 
+  . . . . Q . 
+  Q . . . . . 
+  . . . Q . . 
+  Total solutions: 4
+
+8-Queens:
+  First solution: [4,2,7,3,6,8,5,1]
+  . . . . . . . Q 
+  . Q . . . . . . 
+  . . . Q . . . . 
+  Q . . . . . . . 
+  . . . . . . Q . 
+  . . . . Q . . . 
+  . . Q . . . . . 
+  . . . . . Q . . 
+  Total solutions: 92
+
