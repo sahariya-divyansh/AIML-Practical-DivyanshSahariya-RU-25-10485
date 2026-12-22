@@ -1,0 +1,19 @@
+Arithmetic operations on 17 and 5:
+  17 + 5   = 22
+  17 - 5   = 12
+  17 * 5   = 85
+  17 / 5   = 3.4
+  17 // 5  = 3
+  17 mod 5 = 2
+  17 ** 5  = 1419857
+
+Factorial:
+  0! = 1
+  1! = 1
+  5! = 120
+  10! = 3628800
+  20! = 2432902008176640000
+  -3! is not defined (goal fails)
+
+Fibonacci term number 10 (counting from 0) = 55
+First 15 terms: [0,1,1,2,3,5,8,13,21,34,55,89,144,233,377]

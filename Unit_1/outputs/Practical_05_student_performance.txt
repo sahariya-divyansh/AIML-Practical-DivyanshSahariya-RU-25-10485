@@ -1,0 +1,16 @@
+Student     Average   Category
+aarav       63.67     average
+divyansh    86.33     topper
+kabir       70.67     fail
+priya       92.33     topper
+rohan       45.00     fail
+sneha       75.00     topper
+
+topper: [divyansh,priya,sneha]
+average: [aarav]
+fail: [kabir,rohan]
+
+Reason for failing:
+  rohan scored 35 in ai
+  kabir scored 30 in math
+Class topper: priya

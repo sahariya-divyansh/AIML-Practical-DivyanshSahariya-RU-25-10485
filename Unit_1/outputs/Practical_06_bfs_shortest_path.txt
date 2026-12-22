@@ -1,0 +1,11 @@
+From a to h:
+  Order of visiting : [a,b,c,d,e,f,g,h]
+  Shortest path     : a -> c -> f -> h  (3 edges)
+From d to f:
+  Order of visiting : [d,g,b,h,e,a,f]
+  Shortest path     : d -> g -> h -> f  (3 edges)
+From a to a:
+  Order of visiting : [a]
+  Shortest path     : a  (0 edges)
+From a to i:
+  No path exists

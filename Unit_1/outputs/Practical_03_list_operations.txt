@@ -1,0 +1,15 @@
+Append:
+  [1,2,3] + [4,5,6] = [1,2,3,4,5,6]
+Append run backwards (all ways to split [a,b,c]):
+  [] and [a,b,c]
+  [a] and [b,c]
+  [a,b] and [c]
+  [a,b,c] and []
+Reverse:
+  reverse of [1,2,3,4,5,6] = [6,5,4,3,2,1]
+Search:
+  5 is found in [1,2,3,4,5,6] at position 5
+  9 is not found in [1,2,3,4,5,6]
+Length:
+  length of [1,2,3,4,5,6] = 6
+  length of [] = 0

@@ -1,0 +1,19 @@
+Goal 1: Is divyansh enrolled in ai?
+  yes
+Goal 2: Is rohan enrolled in ai?
+  no
+Goal 3: Who is enrolled in ai?
+  divyansh
+  aarav
+  sneha
+Goal 4: Which courses has divyansh taken?
+  ai - Introduction to AI and ML (dr_sharma)
+  dsa - Data Structures (dr_verma)
+Goal 5: Whom does dr_sharma teach?
+  [aarav,divyansh,priya,sneha]
+Goal 6: Who are the classmates of divyansh?
+  [aarav,rohan,sneha]
+Goal 7: Which students like a course they are enrolled in?
+  divyansh likes ai
+  aarav likes dbms
+  sneha likes ai

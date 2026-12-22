@@ -1,0 +1,17 @@
+Q1. Who teaches Artificial Intelligence?
+  dr_sharma
+Q2. When and where does dr_sharma teach?
+  monday 9:00  section cse_a  room r101
+  tuesday 11:00  section cse_b  room lab1
+  friday 11:00  section cse_a  room lab1
+Q3. What is the Monday timetable of cse_a?
+  9:00  Artificial Intelligence  room r101
+  10:00  Database Systems  room r101
+Q4. Which classes are held in lab1?
+  tuesday 11:00  Artificial Intelligence  (cse_b)
+  wednesday 10:00  Database Systems  (cse_b)
+  friday 11:00  Artificial Intelligence  (cse_a)
+Q5. Which rooms are free on wednesday at 10:00?
+  r102
+Q6. Is there any clash in the timetable?
+  no clash found
