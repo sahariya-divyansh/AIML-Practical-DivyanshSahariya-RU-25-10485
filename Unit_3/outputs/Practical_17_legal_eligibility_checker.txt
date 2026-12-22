@@ -1,0 +1,37 @@
+LEGAL ELIGIBILITY CHECKER
+
+Aarav, age 20
+  Voting     : ELIGIBLE
+  Driving    : ELIGIBLE
+  Employment : ELIGIBLE
+
+Sneha, age 17
+  Voting     : NOT ELIGIBLE
+               - must be 18 or above (age is 17)
+               - name must be in the electoral roll
+  Driving    : ELIGIBLE
+  Employment : NOT ELIGIBLE
+               - person of 14 to 17 cannot do hazardous work
+
+John, age 35
+  Voting     : NOT ELIGIBLE
+               - must be an Indian citizen
+               - name must be in the electoral roll
+  Driving    : NOT ELIGIBLE
+               - must have a valid driving licence
+  Employment : ELIGIBLE
+
+Kabir, age 12
+  Voting     : NOT ELIGIBLE
+               - must be 18 or above (age is 12)
+               - name must be in the electoral roll
+  Driving    : NOT ELIGIBLE
+               - must be 16 or above for gearless 50cc (age is 12)
+               - must have a valid driving licence
+  Employment : NOT ELIGIBLE
+               - child below 14 cannot be employed
+
+Meera, age 18
+  Voting     : ELIGIBLE
+  Driving    : ELIGIBLE
+  Employment : ELIGIBLE

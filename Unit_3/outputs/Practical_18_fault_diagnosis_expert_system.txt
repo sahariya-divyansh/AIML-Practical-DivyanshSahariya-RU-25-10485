@@ -1,0 +1,21 @@
+CAR FAULT DIAGNOSIS EXPERT SYSTEM
+
+Symptoms: engine does not crank, headlights are dim, battery is old
+  R1: IF engine does not crank AND headlights are dim THEN battery is weak
+  R3: IF battery is old AND battery is weak THEN FAULT: dead battery
+  => FAULT: dead battery. Advice: Recharge or replace the battery.
+
+Symptoms: engine cranks, engine does not start, fuel gauge shows empty
+  R5: IF engine cranks AND engine does not start THEN fuel or spark problem
+  R6: IF fuel gauge shows empty AND fuel or spark problem THEN FAULT: no fuel
+  => FAULT: no fuel. Advice: Refill the fuel tank.
+
+Symptoms: temperature gauge is high, coolant level is low, brakes make a squealing noise
+  R8: IF coolant level is low AND temperature gauge is high THEN FAULT: coolant leak
+  R9: IF brakes make a squealing noise THEN FAULT: worn brake pads
+  => FAULT: coolant leak. Advice: Stop driving. Let the engine cool fully before anyone opens the cap.
+  => FAULT: worn brake pads. Advice: Do not drive until the brake pads are replaced.
+
+Symptoms: engine does not crank
+  No fault identified, please visit a mechanic.
+

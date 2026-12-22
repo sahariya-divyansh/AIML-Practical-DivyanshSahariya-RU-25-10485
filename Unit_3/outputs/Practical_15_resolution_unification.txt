@@ -1,0 +1,51 @@
+PART 1: UNIFICATION
+  Knows(John, x)  and  Knows(y, Mary)  ->  {y/John, x/Mary}
+  Knows(John, x)  and  Knows(y, Mother(y))  ->  {y/John, x/Mother(John)}
+  Loves(x, x)  and  Loves(John, Mary)  ->  cannot be unified
+  P(x)  and  P(F(x))  ->  cannot be unified
+
+PART 2: RESOLUTION
+It is a crime for an American to sell weapons to hostile nations. Nono, an enemy
+of America, has missiles, and all of its missiles were sold to it by West, an American.
+
+Knowledge base in clause form:
+  1. Criminal(x1) v ~American(x1) v ~Hostile(x2) v ~Sells(x1, x3, x2) v ~Weapon(x3)
+  2. Sells(West, x1, Nono) v ~Missile(x1) v ~Owns(Nono, x1)
+  3. Hostile(x1) v ~Enemy(x1, America)
+  4. Weapon(x1) v ~Missile(x1)
+  5. Owns(Nono, M1)
+  6. Missile(M1)
+  7. American(West)
+  8. Enemy(Nono, America)
+
+To prove: Criminal(West)
+Assume the opposite: ~Criminal(West)
+  Step 1: ~Criminal(West)
+     with: Criminal(x1) v ~American(x1) v ~Hostile(x2) v ~Sells(x1, x3, x2) v ~Weapon(x3)
+    gives: ~American(West) v ~Hostile(x1) v ~Sells(West, x2, x1) v ~Weapon(x2)
+  Step 2: ~American(West) v ~Hostile(x1) v ~Sells(West, x2, x1) v ~Weapon(x2)
+     with: American(West)
+    gives: ~Hostile(x1) v ~Sells(West, x2, x1) v ~Weapon(x2)
+  Step 3: ~Hostile(x1) v ~Sells(West, x2, x1) v ~Weapon(x2)
+     with: Hostile(x1) v ~Enemy(x1, America)
+    gives: ~Enemy(x1, America) v ~Sells(West, x2, x1) v ~Weapon(x2)
+  Step 4: ~Enemy(x1, America) v ~Sells(West, x2, x1) v ~Weapon(x2)
+     with: Enemy(Nono, America)
+    gives: ~Sells(West, x1, Nono) v ~Weapon(x1)
+  Step 5: ~Sells(West, x1, Nono) v ~Weapon(x1)
+     with: Weapon(x1) v ~Missile(x1)
+    gives: ~Missile(x1) v ~Sells(West, x1, Nono)
+  Step 6: ~Missile(x1) v ~Sells(West, x1, Nono)
+     with: Sells(West, x1, Nono) v ~Missile(x1) v ~Owns(Nono, x1)
+    gives: ~Missile(x1) v ~Owns(Nono, x1)
+  Step 7: ~Missile(x1) v ~Owns(Nono, x1)
+     with: Owns(Nono, M1)
+    gives: ~Missile(M1)
+  Step 8: ~Missile(M1)
+     with: Missile(M1)
+    gives: EMPTY CLAUSE
+  Contradiction found, so the goal is PROVED.
+
+To prove: Criminal(Nono)
+Assume the opposite: ~Criminal(Nono)
+  Empty clause was not derived, so the goal cannot be proved from this knowledge base.

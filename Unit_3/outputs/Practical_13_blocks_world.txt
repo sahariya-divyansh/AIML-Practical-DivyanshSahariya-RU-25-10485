@@ -1,0 +1,27 @@
+Checking stacking states
+
+Tower A-B-C: {'A': 'B', 'B': 'C', 'C': 'table'}
+  VALID: on(A,B), on(B,C), on_table(C), clear(A)
+
+All on table: {'A': 'table', 'B': 'table', 'C': 'table'}
+  VALID: on_table(A), on_table(B), on_table(C), clear(A), clear(B), clear(C)
+
+Two on one block: {'A': 'C', 'B': 'C', 'C': 'table'}
+  INVALID: A and B are both on C
+
+Loop: {'A': 'B', 'B': 'A', 'C': 'table'}
+  INVALID: A is part of a loop and never reaches the table; B is part of a loop and never reaches the table
+
+On itself: {'A': 'A', 'B': 'table', 'C': 'table'}
+  INVALID: A cannot be on itself
+
+Missing block: {'A': 'B', 'B': 'table'}
+  INVALID: position of C is not given
+
+Moving blocks from the initial state to the tower A-B-C
+  Start: on_table(A), on_table(B), on(C,A), clear(B), clear(C)
+  move(A, B) -> not allowed, A is not clear
+  move(C, table) -> on_table(A), on_table(B), on_table(C), clear(A), clear(B), clear(C)
+  move(B, C) -> on_table(A), on(B,C), on_table(C), clear(A), clear(B)
+  move(A, B) -> on(A,B), on(B,C), on_table(C), clear(A)
+  Goal reached: True

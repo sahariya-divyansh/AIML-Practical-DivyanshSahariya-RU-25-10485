@@ -1,0 +1,39 @@
+UNIVERSITY COURSE ADVISORY SYSTEM
+
+Divyansh (semester 5)
+  Interests: ai, data
+  Skills   : python, statistics
+  1. Machine Learning (score 80/100)
+     because you like: ai, data
+  2. Data Visualization (score 70/100)
+     because you like: data
+  3. Computer Vision (score 50/100)
+     because you like: ai
+     learn first     : linear algebra
+
+Priya (semester 3)
+  Interests: design, web
+  Skills   : html
+  1. Web Development (score 80/100)
+     because you like: design, web
+     learn first     : javascript
+  2. Data Visualization (score 30/100)
+     because you like: design
+     learn first     : python
+  3. Game Development (score 30/100)
+     because you like: design
+     learn first     : c++
+
+Rohan (semester 5)
+  Interests: networks, security
+  Skills   : linux
+  1. Cyber Security (score 80/100)
+     because you like: networks, security
+     learn first     : networking
+  2. Cloud Computing (score 70/100)
+     because you like: networks
+
+Sneha (semester 1)
+  Interests: music
+  Skills   : none
+  No suitable elective found, please meet the faculty advisor.

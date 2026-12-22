@@ -1,0 +1,58 @@
+Semantic network:
+  Tweety --is_a--> Canary
+  Pingu --is_a--> Penguin
+  Canary --is_a--> Bird
+  Canary --has_colour--> Yellow
+  Penguin --is_a--> Bird
+  Penguin --cannot--> Fly
+  Bird --is_a--> Animal
+  Bird --has_part--> Wings
+  Bird --can--> Fly
+  Animal --can--> Breathe
+  Animal --needs--> Food
+  Wings --made_of--> Feathers
+
+Forward chaining, Stage 1: is_a links and exceptions
+  Pass 1: 5 new facts
+    Canary is_a Animal         because Canary is_a Bird, Bird is_a Animal
+    Penguin is_a Animal        because Penguin is_a Bird, Bird is_a Animal
+    Pingu cannot Fly           because Pingu is_a Penguin, Penguin cannot Fly
+    Pingu is_a Bird            because Pingu is_a Penguin, Penguin is_a Bird
+    Tweety is_a Bird           because Tweety is_a Canary, Canary is_a Bird
+  Pass 2: 2 new facts
+    Pingu is_a Animal          because Pingu is_a Bird, Bird is_a Animal
+    Tweety is_a Animal         because Tweety is_a Bird, Bird is_a Animal
+
+Forward chaining, Stage 2: inherited properties
+  Pass 1: 18 new facts
+    Bird can Breathe           because Bird is_a Animal, Animal can Breathe
+    Bird has Feathers          because Bird has_part Wings, Wings made_of Feathers
+    Bird needs Food            because Bird is_a Animal, Animal needs Food
+    Canary can Breathe         because Canary is_a Animal, Animal can Breathe
+    Canary can Fly             because Canary is_a Bird, Bird can Fly
+    Canary has_part Wings      because Canary is_a Bird, Bird has_part Wings
+    Canary needs Food          because Canary is_a Animal, Animal needs Food
+    Penguin can Breathe        because Penguin is_a Animal, Animal can Breathe
+    Penguin has_part Wings     because Penguin is_a Bird, Bird has_part Wings
+    Penguin needs Food         because Penguin is_a Animal, Animal needs Food
+    Pingu can Breathe          because Pingu is_a Animal, Animal can Breathe
+    Pingu has_part Wings       because Pingu is_a Bird, Bird has_part Wings
+    Pingu needs Food           because Pingu is_a Animal, Animal needs Food
+    Tweety can Breathe         because Tweety is_a Animal, Animal can Breathe
+    Tweety can Fly             because Tweety is_a Bird, Bird can Fly
+    Tweety has_colour Yellow   because Tweety is_a Canary, Canary has_colour Yellow
+    Tweety has_part Wings      because Tweety is_a Bird, Bird has_part Wings
+    Tweety needs Food          because Tweety is_a Animal, Animal needs Food
+  Pass 2: 4 new facts
+    Canary has Feathers        because Canary is_a Bird, Bird has Feathers
+    Penguin has Feathers       because Penguin is_a Bird, Bird has Feathers
+    Pingu has Feathers         because Pingu is_a Bird, Bird has Feathers
+    Tweety has Feathers        because Tweety is_a Bird, Bird has Feathers
+  Known facts increased from 12 to 41
+
+Queries:
+  Tweety is_a Animal? Yes
+  Tweety can Fly? Yes
+  Pingu can Fly? No
+  Pingu can Breathe? Yes
+  Tweety has Feathers? Yes
